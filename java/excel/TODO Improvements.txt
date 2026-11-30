@@ -1,6 +1,105 @@
-0. how to bifurgat the code ``` i want java,k8s,docker,shell,sql,yml codes in it same ``` how can we make it. 
-1. Ded duplicate identified based on Differnt excel and mark them in COlumn called DUplicate and refernce must be ther 
-2. sorting if 4  sheets selected and deduplicated needed then i wnt first all qiestion of 1 sheet then 2 then 3 then 4 
-3. in normal mode ther eshould be checkbox to hide answer only questions will be shown. and one icon to show answer against each question if i click the answer will be shown and on recliking answer will be hidden.
-4. if i want to provide an two answers for a single or multiple questions tell me how can i disply it and sho/hide a answwer from one of them 
-5. what to sho and what not to show checkbox on normal page like sr no, level, like 
+# Requirements and Enhancements
+
+## 0. Code Categorization
+How can we categorize and organize code snippets by technology within the same HTML page or user interface?
+Required categories:
+- Java
+- Kubernetes (K8s)
+- Docker
+- Shell Scripting
+- SQL
+- YAML (YML)
+Requirements:
+- Each technology should have a separate section or filter.
+- Code snippets should be displayed with proper syntax highlighting.
+- Users should be able to navigate between technology categories easily.
+- Keep everything within the same HTML page or application interface.
+
+## 1. Duplicate Identification Across Excel Sheets
+- Identify duplicate questions across different selected Excel sheets.
+- Add a column named **Duplicate** to mark duplicate questions.
+- Include a reference to the original question, including its sheet name and serial number.
+- Ensure duplicate identification works across all selected sheets.
+- Avoid removing duplicate records; mark them and retain their references.
+
+## 2. Maintain Sheet-Wise Question Ordering
+When multiple sheets (e.g., four sheets) are selected for deduplication:
+- Display all questions from Sheet 1 first.
+- Then display all questions from Sheet 2.
+- Follow the same order for Sheets 3 and 4.
+- Maintain the original question order within each sheet.
+- Do not globally sort questions or rearrange their original sequence.
+
+## 3. Answer Show/Hide Functionality (Normal Mode)
+This functionality must be configurable through a feature flag.
+When enabled:
+- Provide a checkbox to enable **Hide All Answers** mode.
+- Only questions should be displayed initially when this mode is enabled.
+- Add a toggle icon against each question.
+- On clicking the icon, display the corresponding answer.
+- On clicking it again, hide the answer.
+- Allow individual answers to be expanded or collapsed independently.
+When disabled:
+- Retain the existing answer display functionality without changing the current behavior.
+
+## 4. Support Multiple Answers for a Single Question
+- Allow multiple answers to be associated with a single question.
+- Display clear labels such as Answer 1, Answer 2, Answer 3, etc.
+- Provide separate show/hide controls for each answer.
+- Allow users to expand or collapse each answer independently.
+- Ensure that existing single-answer questions continue to work without any changes.
+
+## 5. Customizable Display Columns (Normal Mode)
+Provide checkboxes to control which fields are visible on the normal page.
+Available fields:
+- Serial Number
+- Question
+- Answer
+- Difficulty Level
+- Technology / Category
+- Duplicate Status
+- Reference
+- Like / Favorite
+Requirements:
+- Users should be able to select which fields to display.
+- Hide fields that are not selected.
+- Allow users to change visibility without refreshing the page.
+- Provide sensible default visibility settings.
+- Preserve the selected visibility preferences where applicable.
+
+## 6. Centralized Feature Flag Configuration (Applicable to All Features)
+**Important: Every new functionality introduced in this enhancement must be independently configurable through feature flags.**
+Requirements:
+- Maintain a centralized configuration section for all feature flags.
+- Each functionality must have its own independent ON/OFF flag.
+- Turning a flag ON should enable the corresponding functionality.
+- Turning a flag OFF should disable the corresponding functionality and preserve the existing application behavior.
+- Avoid hardcoding feature availability across multiple places.
+- Make it easy to introduce new feature flags in the future.
+- Ensure disabling one feature does not affect other enabled features.
+- Provide sensible default values for all flags.
+- Configuration changes should not require code modifications or redeployment wherever runtime configuration is supported.
+
+Suggested configuration structure:
+| Feature Flag | Description | Default |
+|---|---|---|
+| ENABLE_CODE_CATEGORIZATION | Enable technology-wise code organization | TRUE |
+| ENABLE_DUPLICATE_DETECTION | Enable cross-sheet duplicate identification | TRUE |
+| ENABLE_SHEET_WISE_ORDERING | Maintain original sheet-wise ordering | TRUE |
+| ENABLE_ANSWER_TOGGLE | Enable answer show/hide functionality | TRUE |
+| ENABLE_MULTIPLE_ANSWERS | Support multiple answers per question | TRUE |
+| ENABLE_COLUMN_VISIBILITY | Enable customizable display columns | TRUE |
+| ENABLE_DUPLICATE_REFERENCE | Display original question references | TRUE |
+| ENABLE_ANSWER_PREFERENCES | Save answer visibility preferences | TRUE |
+
+## 7. Implementation Guidelines
+- Do not break or modify existing functionality unnecessarily.
+- Maintain backward compatibility.
+- Implement each feature independently.
+- Keep the existing UI behavior when a feature flag is disabled.
+- Avoid unnecessary code duplication.
+- Follow clean, modular and maintainable coding practices.
+- Ensure all existing features continue to work as expected.
+- Test both enabled and disabled scenarios for every feature flag.
+
+**Final Objective:** Build a flexible, modular and configurable application where every enhancement can be independently enabled or disabled through centralized feature flags, without requiring changes to the underlying application code.
