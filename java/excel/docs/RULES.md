@@ -489,6 +489,10 @@ consistently regardless of how it was typed.
     Sheet-scoping feature, while auditing for the same class of bug. Any
     future `uniqueValues()` call site outside the browse-mode filter
     popovers needs the same `true` flag.
+- **Sheets are listed in Excel tab order, not alphabetically.**
+  `splice_into_index_html()` groups `DATA` by workbook tab order, and
+  `uniqueValues('sheet')` keeps that order (browse and Interview Mode).
+  Reordering tabs alone needs a Full Resync to take effect.
 - **Topic's popover gets a search box (`.fp-search`), the others don't.**
   Topic (`category`) can run to 100+ distinct values (mixing several
   synced sheets), which is too many to scan/scroll through even as

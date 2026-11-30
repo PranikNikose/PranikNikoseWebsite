@@ -479,6 +479,10 @@ def splice_into_index_html(questions, html_path=INDEX_HTML):
             " -- aborting without writing anything."
         )
 
+    # Group rows by Excel tab order (stable sort keeps row order within a sheet).
+    tab_order = {name: i for i, name in enumerate(wb.sheetnames)}
+    questions = sorted(questions, key=lambda q: tab_order.get(q['sheet'], len(tab_order)))
+
     new_block = 'var DATA = ' + to_js_array_literal(questions) + ';\n'
     new_html = current_html[:m.start()] + new_block + current_html[m.end():]
 
