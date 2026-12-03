@@ -1,5 +1,14 @@
 # Requirements and Enhancements
 
+-1 : 
+i want some variables to be configured based on user selection like Yoe i.e 4 years and 11 months
+currentCTC i.e. 7.15 
+Expected CTC i.e. 14-15 
+
+so that anyone using the HR sheet can change the value of those variables and answer can be changed based on those values eventually my real values will not be displayed to anyone using this html.
+
+
+
 ## 0. Code Categorization
 How can we categorize and organize code snippets by technology within the same HTML page or user interface?
 Required categories:
