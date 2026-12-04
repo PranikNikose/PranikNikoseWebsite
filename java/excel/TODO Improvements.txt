@@ -16,12 +16,7 @@ Requirements:
 - Users should be able to navigate between technology categories easily.
 - Keep everything within the same HTML page or application interface.
 
-## 1. Duplicate Identification Across Excel Sheets
-- Identify duplicate questions across different selected Excel sheets.
-- Add a column named **Duplicate** to mark duplicate questions.
-- Include a reference to the original question, including its sheet name and serial number.
-- Ensure duplicate identification works across all selected sheets.
-- Avoid removing duplicate records; mark them and retain their references.
+
 
 ## 2. Maintain Sheet-Wise Question Ordering
 When multiple sheets (e.g., four sheets) are selected for deduplication:

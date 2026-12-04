@@ -1,0 +1,179 @@
+Mark Duplicate = Yes on these Excel rows. "Keep" is the copy that stays (fullest answer).
+Row = Excel row number (row 1 is the header). Sr.No alone is not unique, so use the row.
+
+=== Junit  (4 rows)
+  row 94   Sr.No 93   What is @SpringBootTest?
+            keep: SpringBoot row 68 (Sr.No 67)
+  row 97   Sr.No 96   How do you test REST controllers?
+            keep: SpringBoot row 69 (Sr.No 68)
+  row 98   Sr.No 97   What is MockMvc?
+            keep: SpringBoot row 69 (Sr.No 68)
+  row 132  Sr.No 131  How do you test JPA repositories?
+            keep: SpringBoot row 102 (Sr.No 101)
+
+=== Spring Frmwrk  (12 rows)
+  row 8    Sr.No 7    What is a Spring Bean?
+            keep: SpringBoot row 13 (Sr.No 12)
+  row 15   Sr.No 14   What is component scanning?
+            keep: SpringBoot row 14 (Sr.No 13)
+  row 17   Sr.No 16   What is the purpose of the @Autowired annotation?
+            keep: SpringBoot row 11 (Sr.No 10)
+  row 82   Sr.No 81   What are Spring Profiles?
+            keep: SpringBoot row 20 (Sr.No 19)
+  row 96   Sr.No 95   What is @RequestMapping?
+            keep: SpringBoot row 24 (Sr.No 23)
+  row 113  Sr.No 112  How does @Transactional work internally?
+            keep: SpringBoot row 86 (Sr.No 85)
+  row 119  Sr.No 118  What are transaction isolation levels?
+            keep: JDBC row 122 (Sr.No 121)
+  row 127  Sr.No 126  What is @ControllerAdvice?
+            keep: SpringBoot row 59 (Sr.No 58)
+  row 128  Sr.No 127  What is @ExceptionHandler?
+            keep: SpringBoot row 59 (Sr.No 58)
+  row 139  Sr.No 138  How can multiple data sources be configured?
+            keep: SpringBoot row 267 (Sr.No 266)
+  row 172  Sr.No 171  How do you optimize Spring application startup time?
+            keep: SpringBoot row 273 (Sr.No 272)
+  row 185  Sr.No 184  How do you implement role-based access control?
+            keep: SpringBoot row 100 (Sr.No 99)
+
+=== Hibernate  (10 rows)
+  row 13   Sr.No 12   What is the purpose of the @Entity annotation?
+            keep: SpringBoot row 33 (Sr.No 32)
+  row 15   Sr.No 14   What is the purpose of the @Id annotation?
+            keep: SpringBoot row 34 (Sr.No 33)
+  row 34   Sr.No 33   What is JPQL?
+            keep: SpringBoot row 54 (Sr.No 53)
+  row 49   Sr.No 48   What is lazy loading?
+            keep: SpringBoot row 56 (Sr.No 55)
+  row 50   Sr.No 49   What is eager loading?
+            keep: SpringBoot row 57 (Sr.No 56)
+  row 97   Sr.No 96   What is the N+1 query problem?
+            keep: SpringBoot row 80 (Sr.No 79)
+  row 122  Sr.No 121  What is optimistic locking?
+            keep: SpringBoot row 83 (Sr.No 82)
+  row 123  Sr.No 122  What is pessimistic locking?
+            keep: SpringBoot row 84 (Sr.No 83)
+  row 127  Sr.No 126  What are transaction isolation levels?
+            keep: JDBC row 122 (Sr.No 121)
+  row 195  Sr.No 194  How do you troubleshoot connection pool exhaustion?
+            keep: JDBC row 182 (Sr.No 181)
+
+=== Spring Sec.  (6 rows)
+  row 5    Sr.No 4    What is authentication?
+            keep: SpringBoot row 72 (Sr.No 71)
+  row 6    Sr.No 5    What is authorization?
+            keep: SpringBoot row 73 (Sr.No 72)
+  row 82   Sr.No 81   What is JWT?
+            keep: SpringBoot row 93 (Sr.No 92)
+  row 122  Sr.No 121  What is OAuth 2.0?
+            keep: SpringBoot row 94 (Sr.No 93)
+  row 124  Sr.No 123  What is OpenID Connect?
+            keep: SpringBoot row 95 (Sr.No 94)
+  row 148  Sr.No 147  How do you secure sensitive configuration values?
+            keep: Spring Frmwrk row 182 (Sr.No 181)
+
+=== SpringBoot  (6 rows)
+  row 130  Sr.No 129  How would you troubleshoot high CPU usage?
+            keep: Spring Frmwrk row 195 (Sr.No 194)
+  row 268  Sr.No 267  How does JUnit help improve code quality?
+            keep: Junit row 11 (Sr.No 10)
+  row 269  Sr.No 268  What is the Spring IoC Container?
+            keep: Spring Frmwrk row 9 (Sr.No 8)
+  row 270  Sr.No 269  What are circular dependencies in Spring?
+            keep: Spring Frmwrk row 57 (Sr.No 56)
+  row 271  Sr.No 270  What is HandlerInterceptor?
+            keep: Spring Frmwrk row 124 (Sr.No 123)
+  row 272  Sr.No 271  How does Spring integrate with JDBC?
+            keep: Spring Frmwrk row 132 (Sr.No 131)
+
+=== Microservices  (5 rows)
+  row 12   Sr.No 11   What is a REST API?
+            keep: SpringBoot row 21 (Sr.No 20) (+1 more)
+  row 13   Sr.No 12   What is the purpose of HTTP status codes?
+            keep: SpringBoot row 30 (Sr.No 29)
+  row 99   Sr.No 98   What is connection pooling?
+            keep: JDBC row 102 (Sr.No 101)
+  row 289  Sr.No 289  How do you call a different service in Spring Boot?
+            keep: SpringBoot row 203 (Sr.No 202)
+  row 296  Sr.No 296  What is Resilience4j?
+            keep: SpringBoot row 145 (Sr.No 144)
+
+=== API  (18 rows)
+  row 52   Sr.No 51   What is a REST API?
+            keep: SpringBoot row 21 (Sr.No 20)
+  row 58   Sr.No 57   What is idempotency?
+            keep: Microservices row 59 (Sr.No 58)
+  row 72   Sr.No 71   What is authentication?
+            keep: SpringBoot row 72 (Sr.No 71)
+  row 73   Sr.No 72   What is authorization?
+            keep: SpringBoot row 73 (Sr.No 72)
+  row 78   Sr.No 77   What is JWT?
+            keep: SpringBoot row 93 (Sr.No 92)
+  row 79   Sr.No 78   What are the components of a JWT token?
+            keep: Spring Sec. row 83 (Sr.No 82)
+  row 80   Sr.No 79   How does JWT authentication work?
+            keep: SpringBoot row 93 (Sr.No 92)
+  row 103  Sr.No 102  How do you secure REST APIs?
+            keep: SpringBoot row 71 (Sr.No 70)
+  row 104  Sr.No 103  What is OAuth 2.0?
+            keep: SpringBoot row 94 (Sr.No 93)
+  row 106  Sr.No 105  What is OpenID Connect?
+            keep: SpringBoot row 95 (Sr.No 94)
+  row 139  Sr.No 138  What is canary deployment?
+            keep: Microservices row 122 (Sr.No 121)
+  row 163  Sr.No 162  What is eventual consistency?
+            keep: Microservices row 29 (Sr.No 28)
+  row 165  Sr.No 164  What is the Saga pattern?
+            keep: Microservices row 68 (Sr.No 67)
+  row 170  Sr.No 169  What is service discovery?
+            keep: Microservices row 19 (Sr.No 18)
+  row 176  Sr.No 175  What is mutual TLS (mTLS)?
+            keep: Microservices row 107 (Sr.No 106)
+  row 184  Sr.No 183  What is distributed tracing?
+            keep: Microservices row 115 (Sr.No 114)
+  row 214  Sr.No 213  When would you choose gRPC over REST?
+            keep: Microservices row 86 (Sr.No 85)
+  row 253  Sr.No 251  How to migrate API from HTTP to HTTPS?
+            keep: Microservices row 286 (Sr.No 286)
+
+=== RDBMS  (9 rows)
+  row 41   Sr.No 40   How do you sort query results?
+            keep: Hibernate row 88 (Sr.No 87)
+  row 94   Sr.No 95   What is transaction consistency?
+            keep: JDBC row 78 (Sr.No 77)
+  row 124  Sr.No 125  What is Read Uncommitted isolation level?
+            keep: JDBC row 123 (Sr.No 122)
+  row 125  Sr.No 126  What is Read Committed isolation level?
+            keep: JDBC row 124 (Sr.No 123)
+  row 126  Sr.No 127  What is Repeatable Read isolation level?
+            keep: JDBC row 125 (Sr.No 124)
+  row 127  Sr.No 128  What is Serializable isolation level?
+            keep: JDBC row 126 (Sr.No 125)
+  row 140  Sr.No 142  What is deadlock?
+            keep: CoreJava row 85 (Sr.No 84)
+  row 143  Sr.No 145  Why is connection pooling important?
+            keep: JDBC row 103 (Sr.No 102)
+  row 189  Sr.No 191  What is SQL injection?
+            keep: JDBC row 49 (Sr.No 48)
+
+=== React  (1 rows)
+  row 17   Sr.No 16   What is lazy loading?
+            keep: SpringBoot row 56 (Sr.No 55)
+
+=== NEEDS YOUR JUDGMENT: repeated inside one sheet (not marked above)
+  What is the difference between checked and unchecked exceptions?
+     keep? CoreJava row 28 (Sr.No 27), answer 421 chars
+     dup?  CoreJava row 27 (Sr.No 26), answer 375 chars
+  What objects are eligible for garbage collection?
+     keep? CoreJava row 36 (Sr.No 35), answer 468 chars
+     dup?  CoreJava row 73 (Sr.No 72), answer 69 chars
+  What is Maven Central Repository?
+     keep? Maven row 91 (Sr.No 90), answer 53 chars
+     dup?  Maven row 34 (Sr.No 33), answer 50 chars
+  What is pagination and sorting in Spring Data JPA?
+     keep? SpringBoot row 46 (Sr.No 45), answer 487 chars
+     dup?  SpringBoot row 47 (Sr.No 46), answer 373 chars
+  What is semantic search?
+     keep? AI row 29 (Sr.No 28), answer 0 chars
+     dup?  AI row 75 (Sr.No 74), answer 0 chars
