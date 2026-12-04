@@ -53,11 +53,13 @@ import extract_data as ed
 QUIET = '--quiet' in sys.argv or '-q' in sys.argv
 
 FIELDS_TO_COMPARE = ['srNo', 'category', 'level', 'question',
-                      'questionParts', 'answer', 'answerPlain', 'priority', 'company']
+                      'questionParts', 'answer', 'answerPlain', 'priority', 'company', 'duplicate']
 
 
 def diff_entry(old, new):
-    return [f for f in FIELDS_TO_COMPARE if old.get(f) != new.get(f)]
+    # Rows synced before the Duplicate column existed lack the key: treat as 'No'.
+    return [f for f in FIELDS_TO_COMPARE
+            if old.get(f, 'No' if f == 'duplicate' else None) != new.get(f)]
 
 
 def keyed_by_identity(questions):

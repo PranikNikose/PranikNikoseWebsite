@@ -352,6 +352,7 @@ def extract(sheets=None, rows_per_sheet=None):
         col_answers = find_col(header, 'answer')
         col_priority = find_col(header, 'priority', 'proority')
         col_company = find_col(header, 'company')
+        col_duplicate = find_col(header, 'duplicate')
 
         taken = 0
         ordinal = 0
@@ -373,6 +374,8 @@ def extract(sheets=None, rows_per_sheet=None):
             topic = plain(ws.cell(row=row, column=col_topic).value) if col_topic else ''
             priority = plain(ws.cell(row=row, column=col_priority).value) if col_priority else ''
             company = plain(ws.cell(row=row, column=col_company).value) if col_company else ''
+            dup_raw = plain(ws.cell(row=row, column=col_duplicate).value) if col_duplicate else ''
+            duplicate = 'Yes' if dup_raw.strip().lower() in ('yes', 'y', 'true') else 'No'
 
             # Level is driven by Years when it resolves to a real band. When
             # Years is blank/unparseable, fall back to the sheet's own raw
@@ -411,7 +414,8 @@ def extract(sheets=None, rows_per_sheet=None):
                 'answer': answer_html,
                 'answerPlain': answer_plain,
                 'priority': priority,
-                'company': company
+                'company': company,
+                'duplicate': duplicate
             })
             taken += 1
         per_sheet_counts[sheet] = taken

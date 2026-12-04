@@ -493,6 +493,18 @@ consistently regardless of how it was typed.
   `splice_into_index_html()` groups `DATA` by workbook tab order, and
   `uniqueValues('sheet')` keeps that order (browse and Interview Mode).
   Reordering tabs alone needs a Full Resync to take effect.
+- **Personal values are `{{yoe}}`, `{{currentCTC}}`, `{{expectedCTC}}` tags
+  in Excel, never real numbers.** `applyVars()` fills them from
+  localStorage (`myVars`, set via the "My details" panel); defaults are
+  `X years` / `X LPA`. Values are typed with their unit. Real values must
+  not be written into Excel or `index.html`.
+- **Duplicate is a per-sheet Excel column (`Duplicate`, Yes/No), nothing
+  more.** `extract_data.py` stores `duplicate: 'Yes'|'No'` (blank or
+  missing column = `No`); no "duplicate of" reference, since those go
+  stale when rows move. Browse mode has a Duplicate filter pill (fixed
+  `No`/`Yes` chips, no sort, default = everything shown). Rows synced
+  before the column existed have no `duplicate` key and count as `No`.
+  Not applied in Interview Mode.
 - **Topic's popover gets a search box (`.fp-search`), the others don't.**
   Topic (`category`) can run to 100+ distinct values (mixing several
   synced sheets), which is too many to scan/scroll through even as
