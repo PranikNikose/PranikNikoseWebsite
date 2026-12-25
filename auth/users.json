@@ -1,0 +1,32 @@
+{
+  "salt": "341629e0332aa475",
+  "sessionMinutes": 480,
+  "protected": [
+    "/java/",
+    "/devops/"
+  ],
+  "roles": {
+    "admin": {
+      "paths": [
+        "/java/",
+        "/devops/"
+      ]
+    },
+    "java": {
+      "paths": [
+        "/java/"
+      ]
+    },
+    "devops": {
+      "paths": [
+        "/devops/"
+      ]
+    }
+  },
+  "users": {
+    "praniknikose": {
+      "role": "admin",
+      "hash": "f6b88e9deefb63e0e208e2cef9ff6ee6a757b3eccabc3934e58da29da520ef73"
+    }
+  }
+}
